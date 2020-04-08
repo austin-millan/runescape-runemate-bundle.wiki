@@ -27,3 +27,10 @@ libGL error: failed to load driver: vmwgfx
 ...
 ```
 
+## Known Issues
+
+### X11 Errors
+
+1. Can't connect to X11 window server using ':0' as the value of the DISPLAY variable.
+
+This issues occurs when your local machine isn't running an X Server, which is required for the creation of graphical user-interface (GUI) windows. If you are running Linux / Debian distro, you should be able to resolve this by setting up an X Server and making sure it's running with the command: `xhost +local:$(id -un)`
